@@ -11,10 +11,10 @@ Functionality & MVP
 
 The user will be able to:
 
-Start, pause and reset the game board.
-Move both avatars with mouse and keyboard control.
-Take damage from and able to attack the enemy
-Be able to purchase randomly dropped loot or currency
+* Start, pause and reset the game board.
+* Move both avatars with mouse and keyboard control.
+* Take damage from and able to attack the enemy
+* Be able to purchase randomly dropped loot or currency
 
 In addition, this project will include:
 
@@ -22,3 +22,5 @@ In addition, this project will include:
 * A production reading	
 
 Wireframe: 
+
+![](https://whimsical.com/5q3e8sWPs5AH5Rtas2rXDN)
